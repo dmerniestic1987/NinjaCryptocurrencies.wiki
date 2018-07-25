@@ -36,7 +36,7 @@ Ejecutar con USB
 
 ***
 
-## Ejercicio 3:
+## Ejercicio 3: Crear Intefaz Gráfica
 1. Buscar el archivo app -> res -> layout -> content_main.xml
 2. Air arriba de todo y cambiar la etiqueta android.support.constraint.ConstraintLayout por RelativeLayout.
 3. Debería quedar:
@@ -56,4 +56,60 @@ Ejecutar con USB
 
 
 ***
-Ejercicio 4.
+## Ejercicio 4: Agregar mensajes de LOG
+1. Abrimos la clase MainActivity.java
+2. Agregamos Log.d("TAGTALLER", "Cualquier dato");
+`
+public class MainActivity extends AppCompatActivity {
+
+    @Override
+    protected void onCreate(Bundle savedInstanceState) {
+        super.onCreate(savedInstanceState);
+        setContentView(R.layout.activity_main);
+        Toolbar toolbar = (Toolbar) findViewById(R.id.toolbar);
+        setSupportActionBar(toolbar);
+
+        FloatingActionButton fab = (FloatingActionButton) findViewById(R.id.fab);
+        fab.setOnClickListener(new View.OnClickListener() {
+            @Override
+            public void onClick(View view) {
+                Snackbar.make(view, "Sarlanga Marlanga", Snackbar.LENGTH_LONG)
+                        .setAction("Action", null).show();
+
+                Log.d("TAGTALLER", " CLICK EN SARLANGA MARLANGA");
+
+
+            }
+        });
+
+        Log.d("TAGTALLER", " * * * *Estamos en onCreate()");
+    }
+
+    @Override
+    public boolean onCreateOptionsMenu(Menu menu) {
+        // Inflate the menu; this adds items to the action bar if it is present.
+        getMenuInflater().inflate(R.menu.menu_main, menu);
+
+        Log.d("TAGTALLER", "onCreateMenuOption ** ");
+        return true;
+    }
+
+    @Override
+    public boolean onOptionsItemSelected(MenuItem item) {
+        // Handle action bar item clicks here. The action bar will
+        // automatically handle clicks on the Home/Up button, so long
+        // as you specify a parent activity in AndroidManifest.xml.
+        int id = item.getItemId();
+
+        //noinspection SimplifiableIfStatement
+        if (id == R.id.action_settings) {
+
+            Log.d("TAGTALLER", "CLICK EN SETTINGS ");
+            return true;
+        }
+
+
+        return super.onOptionsItemSelected(item);
+    }
+}
+`
