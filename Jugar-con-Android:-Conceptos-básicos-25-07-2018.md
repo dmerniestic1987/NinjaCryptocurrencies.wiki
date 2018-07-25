@@ -59,7 +59,7 @@ Ejecutar con USB
 ## Ejercicio 4: Agregar mensajes de LOG
 1. Abrimos la clase MainActivity.java
 2. Agregamos Log.d("TAGTALLER", "Cualquier dato");
-`
+`<pre>
 public class MainActivity extends AppCompatActivity {
 
     @Override
@@ -112,6 +112,7 @@ public class MainActivity extends AppCompatActivity {
         return super.onOptionsItemSelected(item);
     }
 }
+</pre>
 `
 
 ***
@@ -124,29 +125,29 @@ public class MainActivity extends AppCompatActivity {
         super.onStart();
         Log.d("TAGTALLER", " * * * *Estamos en onStart()");
     }
-</pre>
-`
 
-`    @Override
+    @Override
     protected void onResume() {
         super.onResume();
         Log.d("TAGTALLER", " * * * *Estamos en onResume()");
-    }`
+    }
 
-`    @Override
+    @Override
     protected void onDestroy() {
         super.onDestroy();
         Log.d("TAGTALLER", " * * * *Estamos en onDestroy()");
-    }`
+    }
 
-`    @Override
+    @Override
     protected void onStop() {
         super.onStop();
         Log.d("TAGTALLER", " * * * *Estamos en onStop()");
-    }`
+    }
 
-`    @Override
+    @Override
     protected void onPause() {
         super.onPause();
         Log.d("TAGTALLER", " * * * *Estamos en onPause()");
-    }`
+    }
+</pre>
+`
