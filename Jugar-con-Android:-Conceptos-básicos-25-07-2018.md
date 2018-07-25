@@ -139,7 +139,6 @@ public class MainActivity extends AppCompatActivity {
         super.onPause();
         Log.d("TAGTALLER", " * * * *Estamos en onPause()");
     }
-</pre>
 ```
 
 ***
