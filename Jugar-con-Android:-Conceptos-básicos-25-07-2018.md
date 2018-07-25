@@ -42,7 +42,6 @@ Ejecutar con USB
 3. Debería quedar:
 4. Creatividad
 
-`
 <?xml version="1.0" encoding="utf-8"?>
 <RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto"
@@ -54,7 +53,6 @@ Ejecutar con USB
     tools:showIn="@layout/activity_main"
     android:orientation="horizontal">
 </RelativeLayout>
-`
 
 
 ***
@@ -110,6 +108,7 @@ public class MainActivity extends AppCompatActivity {
 ## Ejercicio 5: Ciclo de vida de App.
 1. Abrir MainActivity.java
 2. Agregar los siguientes  métodos.
+3. Ejecutar
 `<pre>
     @Override
     protected void onStart() {
@@ -142,3 +141,6 @@ public class MainActivity extends AppCompatActivity {
     }
 </pre>
 `
+
+***
+## Ejercicio 6: Disparar otro Activity
