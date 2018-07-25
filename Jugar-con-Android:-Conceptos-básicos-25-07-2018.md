@@ -175,3 +175,26 @@ public class MainActivity extends AppCompatActivity {
     }
 </pre>
 `
+
+***
+## Ejercicio 7: Agregar Imagenes
+1. Abrir el archivo content_nuevo.xml
+2. Sustituir <android.support.constraint.ConstraintLayout por LinearLayout. 
+3. Agregar android:orientation="vertical"
+Quedaría: 
+`
+<pre>
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    app:layout_behavior="@string/appbar_scrolling_view_behavior"
+    tools:context=".NuevoActivity"
+    tools:showIn="@layout/activity_nuevo"
+    android:orientation="vertical">
+
+</LinearLayout>
+</pre>
+`
