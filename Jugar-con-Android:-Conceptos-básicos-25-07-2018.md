@@ -1,6 +1,7 @@
 # Jugar con Android: Conceptos básicos
 
-## Ejercicio 1:
+## Ejercicio 1: Crear Proyecto
+
 Crear un nuevo proyecto AndroidStudio.
 1. Click en "File" -> New -> Project
 2. Application Name: TallerNinja
@@ -14,7 +15,8 @@ Crear un nuevo proyecto AndroidStudio.
 
 ***
 
-## Ejercicio 2:
+## Ejercicio 2: Ejecutar App.
+Ejecutar con AVD
 1. Run 
 2. Click en "Create new Virtual Device"
 3. Pantalla Select Hardware: Buscamos "Nexus 4" en la lista y hacemos click.
@@ -24,6 +26,13 @@ Crear un nuevo proyecto AndroidStudio.
 7. AVD Name: Taller Jugando Android
 8. Finish
 
+Ejecutar con USB
+1. Habilitar Modo desarrollador en dispositivo -> 
+      "Configuración -> Acerca del Teléfono -> Click 7 Veces en número de compilación"
+2. Enchufar cable USB.
+3. Click en "Confiar siempre en esta computadora"
+4. Seleccionar dispositivo.
+5. Run
 
 ***
 
@@ -44,3 +53,7 @@ Crear un nuevo proyecto AndroidStudio.
     tools:showIn="@layout/activity_main"
     android:orientation="horizontal">
 </RelativeLayout>`
+
+
+***
+Ejercicio 4.
