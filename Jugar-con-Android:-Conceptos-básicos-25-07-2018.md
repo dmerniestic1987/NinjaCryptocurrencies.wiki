@@ -7,7 +7,9 @@ Crear un nuevo proyecto AndroidStudio.
 2. Application Name: TallerNinja
 3. Company Domain: com.taller.ninja
 4. Next
-5. Marcar "Phone and Tablet" y buscar Android 8.0.0
+5. Marcar "Phone and Tablet" y buscar 
+      * API26 Android 8.0.0 (para emulador)   o bien
+      * API 18 Android 4.4 (para dispositivo)
 6. Next
 7. Basic Activity
 6. Dejar el nombre por default MainActivity
