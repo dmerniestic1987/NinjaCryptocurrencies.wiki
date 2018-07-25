@@ -185,7 +185,7 @@ public class MainActivity extends AppCompatActivity {
 5. Agregar android:orientation="vertical"
 Quedaría: 
 
-`
+```xml
 <?xml version="1.0" encoding="utf-8"?>
 <LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto"
@@ -210,5 +210,5 @@ Quedaría:
         android:layout_height="wrap_content"
         app:srcCompat="@drawable/gatito" />
 </LinearLayout>
-`
+```
 
