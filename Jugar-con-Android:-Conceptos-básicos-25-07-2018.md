@@ -177,14 +177,14 @@ public class MainActivity extends AppCompatActivity {
 `
 
 ***
-## Ejercicio 7: Agregar Imagenes
-1. Abrir el archivo content_nuevo.xml
-2. Sustituir <android.support.constraint.ConstraintLayout por LinearLayout. 
-3. Agregar android:orientation="vertical"
+## Ejercicio 7: Agregar Imágenes
+1. Descargar archivos de ejemplo: [https://drive.google.com/drive/folders/1uhvUNTxoXv7M57SK4nyhRCFAD2FvcQ6Q?usp=sharing](https://drive.google.com/drive/folders/1uhvUNTxoXv7M57SK4nyhRCFAD2FvcQ6Q?usp=sharing)
+2. Agregar imagenes al proyecto AndroidStudio -> Carpeta app -> res -> drawable
+3. Abrir el archivo content_nuevo.xml
+4. Sustituir <android.support.constraint.ConstraintLayout por LinearLayout. 
+5. Agregar android:orientation="vertical"
 Quedaría: 
-`
-<pre>
-<?xml version="1.0" encoding="utf-8"?>
+`<?xml version="1.0" encoding="utf-8"?>
 <LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto"
     xmlns:tools="http://schemas.android.com/tools"
@@ -195,6 +195,17 @@ Quedaría:
     tools:showIn="@layout/activity_nuevo"
     android:orientation="vertical">
 
-</LinearLayout>
-</pre>
-`
+
+    <ImageView
+        android:id="@+id/imageView"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:srcCompat="@drawable/dedos" />
+
+    <ImageView
+        android:id="@+id/imageView2"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:srcCompat="@drawable/gatito" />
+</LinearLayout>`
+
