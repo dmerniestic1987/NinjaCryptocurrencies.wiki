@@ -279,3 +279,9 @@ Quedaría:
 </LinearLayout>
 ```
 
+***
+## Ejercicio 8: Clonar NinjaCryptocurrencies
+1. Abrir una consola. Alt + Barra espaciadora y teclear: konsole
+2. mkdir srcTallerNinja
+3. cd srcTallerNinja
+4. git clone https://github.com/diegomernies/NinjaCryptocurrencies.git
