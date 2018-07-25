@@ -143,3 +143,35 @@ public class MainActivity extends AppCompatActivity {
 
 ***
 ## Ejercicio 6: Disparar otro Activity
+1. Crear nuevo Activity "NuevoActivity"
+2. Abrir MainActivity.java
+3. Buscar método onCreate y agregar Intent en método onClick
+`
+<pre>
+    @Override
+    protected void onCreate(Bundle savedInstanceState) {
+        super.onCreate(savedInstanceState);
+        setContentView(R.layout.activity_main);
+        Toolbar toolbar = (Toolbar) findViewById(R.id.toolbar);
+        setSupportActionBar(toolbar);
+
+        FloatingActionButton fab = (FloatingActionButton) findViewById(R.id.fab);
+        fab.setOnClickListener(new View.OnClickListener() {
+            @Override
+            public void onClick(View view) {
+                Snackbar.make(view, "Sarlanga Marlanga", Snackbar.LENGTH_LONG)
+                        .setAction("Action", null).show();
+
+                Log.d("TAGTALLER", " CLICK EN SARLANGA MARLANGA");
+
+                //Con esto abrimos un nuevo Activity
+                Intent intent = new Intent(getBaseContext(), NuevoActivity.class);
+                startActivity(intent);
+
+            }
+        });
+
+        Log.d("TAGTALLER", " * * * *Estamos en onCreate()");
+    }
+</pre>
+`
