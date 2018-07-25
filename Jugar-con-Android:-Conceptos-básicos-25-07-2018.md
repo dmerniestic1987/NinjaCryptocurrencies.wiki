@@ -43,7 +43,6 @@ Ejecutar con USB
 4. Creatividad
 
 `
-<pre>
 <?xml version="1.0" encoding="utf-8"?>
 <RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto"
@@ -55,7 +54,6 @@ Ejecutar con USB
     tools:showIn="@layout/activity_main"
     android:orientation="horizontal">
 </RelativeLayout>
-</pre>
 `
 
 
@@ -81,8 +79,6 @@ public class MainActivity extends AppCompatActivity {
                         .setAction("Action", null).show();
 
                 Log.d("TAGTALLER", " CLICK EN SARLANGA MARLANGA");
-
-
             }
         });
 
@@ -91,7 +87,6 @@ public class MainActivity extends AppCompatActivity {
 
     @Override
     public boolean onCreateOptionsMenu(Menu menu) {
-        // Inflate the menu; this adds items to the action bar if it is present.
         getMenuInflater().inflate(R.menu.menu_main, menu);
 
         Log.d("TAGTALLER", "onCreateMenuOption ** ");
@@ -100,19 +95,11 @@ public class MainActivity extends AppCompatActivity {
 
     @Override
     public boolean onOptionsItemSelected(MenuItem item) {
-        // Handle action bar item clicks here. The action bar will
-        // automatically handle clicks on the Home/Up button, so long
-        // as you specify a parent activity in AndroidManifest.xml.
         int id = item.getItemId();
-
-        //noinspection SimplifiableIfStatement
         if (id == R.id.action_settings) {
-
             Log.d("TAGTALLER", "CLICK EN SETTINGS ");
             return true;
         }
-
-
         return super.onOptionsItemSelected(item);
     }
 }
