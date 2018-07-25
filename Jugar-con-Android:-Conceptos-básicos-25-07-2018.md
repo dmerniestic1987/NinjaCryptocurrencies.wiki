@@ -285,3 +285,8 @@ Quedaría:
 2. mkdir srcTallerNinja
 3. cd srcTallerNinja
 4. git clone https://github.com/diegomernies/NinjaCryptocurrencies.git
+5. Darse de alta en Firebase con cuenta de Google.
+6. Copiar el nombre del paquete. 
+7. Descargar la google-services.json
+8. Pegarlo en la carpeta App.
+9. Correr
