@@ -42,7 +42,8 @@ Ejecutar con USB
 3. Debería quedar:
 4. Creatividad
 
-`<pre>
+`
+<pre>
 <?xml version="1.0" encoding="utf-8"?>
 <RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto"
