@@ -109,7 +109,7 @@ public class MainActivity extends AppCompatActivity {
 1. Abrir MainActivity.java
 2. Agregar los siguientes  métodos.
 3. Ejecutar
-`<pre>
+```java
     @Override
     protected void onStart() {
         super.onStart();
@@ -140,15 +140,14 @@ public class MainActivity extends AppCompatActivity {
         Log.d("TAGTALLER", " * * * *Estamos en onPause()");
     }
 </pre>
-`
+```
 
 ***
 ## Ejercicio 6: Disparar otro Activity
 1. Crear nuevo Activity "NuevoActivity"
 2. Abrir MainActivity.java
 3. Buscar método onCreate y agregar Intent en método onClick
-`
-<pre>
+```java
     @Override
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
@@ -174,8 +173,7 @@ public class MainActivity extends AppCompatActivity {
 
         Log.d("TAGTALLER", " * * * *Estamos en onCreate()");
     }
-</pre>
-`
+```
 
 ***
 ## Ejercicio 7: Agregar Imágenes
