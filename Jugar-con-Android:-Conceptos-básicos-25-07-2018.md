@@ -292,3 +292,15 @@ Quedaría:
 7. Descargar la google-services.json
 8. Pegarlo en la carpeta App.
 9. Correr
+
+
+
+```java
+        boton = this.findViewById(R.id.button2);
+        boton.setOnClickListener(new View.OnClickListener() {
+            @Override
+            public void onClick(View v) {
+                
+            }
+        });
+```
