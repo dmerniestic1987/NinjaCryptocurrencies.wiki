@@ -42,7 +42,8 @@ Ejecutar con USB
 3. Debería quedar:
 4. Creatividad
 
-`<?xml version="1.0" encoding="utf-8"?>
+```xml
+<?xml version="1.0" encoding="utf-8"?>
 <RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto"
     xmlns:tools="http://schemas.android.com/tools"
@@ -52,7 +53,8 @@ Ejecutar con USB
     tools:context=".MainActivity"
     tools:showIn="@layout/activity_main"
     android:orientation="horizontal">
-</RelativeLayout>`
+</RelativeLayout>
+```
 
 ***
 ## Ejercicio 4: Agregar mensajes de LOG
