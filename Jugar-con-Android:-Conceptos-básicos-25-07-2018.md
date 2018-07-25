@@ -113,3 +113,39 @@ public class MainActivity extends AppCompatActivity {
     }
 }
 `
+
+***
+## Ejercicio 5: Ciclo de vida de App.
+1. Abrir MainActivity.java
+2. Agregar los siguientes  métodos.
+`
+    @Override
+    protected void onStart() {
+        super.onStart();
+        Log.d("TAGTALLER", " * * * *Estamos en onStart()");
+    }
+`
+
+`    @Override
+    protected void onResume() {
+        super.onResume();
+        Log.d("TAGTALLER", " * * * *Estamos en onResume()");
+    }`
+
+`    @Override
+    protected void onDestroy() {
+        super.onDestroy();
+        Log.d("TAGTALLER", " * * * *Estamos en onDestroy()");
+    }`
+
+`    @Override
+    protected void onStop() {
+        super.onStop();
+        Log.d("TAGTALLER", " * * * *Estamos en onStop()");
+    }`
+
+`    @Override
+    protected void onPause() {
+        super.onPause();
+        Log.d("TAGTALLER", " * * * *Estamos en onPause()");
+    }`
