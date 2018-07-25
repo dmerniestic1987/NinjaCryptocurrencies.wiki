@@ -60,7 +60,7 @@ Ejecutar con USB
 ## Ejercicio 4: Agregar mensajes de LOG
 1. Abrimos la clase MainActivity.java
 2. Agregamos Log.d("TAGTALLER", "Cualquier dato");
-`<pre>
+```java
 public class MainActivity extends AppCompatActivity {
 
     @Override
@@ -102,8 +102,7 @@ public class MainActivity extends AppCompatActivity {
         return super.onOptionsItemSelected(item);
     }
 }
-</pre>
-`
+```
 
 ***
 ## Ejercicio 5: Ciclo de vida de App.
