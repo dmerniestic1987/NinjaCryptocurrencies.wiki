@@ -11,7 +11,7 @@ Crear un nuevo proyecto AndroidStudio.
       * API 26 Android 8.0.0 (para emulador)   o bien
       * API 18 Android 4.4   (para dispositivo)
 6. Next
-7. Basic Activity
+**7. Empty Activity**
 6. Dejar el nombre por default MainActivity
 
 
@@ -39,10 +39,9 @@ Ejecutar con USB
 ***
 
 ## Ejercicio 3: Crear Intefaz Gráfica
-1. Buscar el archivo app -> res -> layout -> content_main.xml
-2. Air arriba de todo y cambiar la etiqueta android.support.constraint.ConstraintLayout por RelativeLayout.
+1. Buscar el archivo **app -> res -> layout -> activity_main.xml**
+2. Ir arriba de todo y cambiar la etiqueta android.support.constraint.ConstraintLayout por **RelativeLayout**.
 3. Debería quedar:
-4. Creatividad
 
 ```xml
 <?xml version="1.0" encoding="utf-8"?>
@@ -52,7 +51,6 @@ Ejecutar con USB
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     tools:context=".Ejercicio3">
-
 
     <TextView
         android:id="@+id/textView3"
@@ -95,14 +93,6 @@ Ejecutar con USB
         android:layout_marginBottom="171dp"
         android:background="@android:color/holo_green_dark"
         android:text="Enviar e-Mail" />
-
-    <SeekBar
-        android:id="@+id/seekBar"
-        android:layout_width="229dp"
-        android:layout_height="wrap_content"
-        android:layout_alignParentBottom="true"
-        android:layout_centerHorizontal="true"
-        android:layout_marginBottom="119dp" />
 
     <RatingBar
         android:id="@+id/ratingBar"
