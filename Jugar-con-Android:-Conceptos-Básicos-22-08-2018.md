@@ -260,7 +260,7 @@ public class MainActivity extends AppCompatActivity {
     }
 }
 ```
-## Ejercicio 7: Disparar otro Activity
+## Ejercicio 7: Enviar un Mail
 1. Abrir MainActivity.java
 2. Buscar método onCreate y agregar Intent en método onClick
 
