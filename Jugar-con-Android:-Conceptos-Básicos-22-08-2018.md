@@ -260,9 +260,95 @@ public class MainActivity extends AppCompatActivity {
     }
 }
 ```
+## Ejercicio 7: Disparar otro Activity
+1. Abrir MainActivity.java
+2. Buscar método onCreate y agregar Intent en método onClick
+
+```java
+import android.content.Intent;
+import android.net.Uri;
+import android.support.v7.app.AppCompatActivity;
+import android.os.Bundle;
+import android.util.Log;
+import android.view.View;
+import android.widget.Button;
+import android.widget.Toast;
+
+public class MainActivity extends AppCompatActivity {
+    //Agregamos las referenicas de los botones a nuestra clase
+    private Button botonRegistrarLog;
+    private Button botonNuevoActivity;
+    private Button botonMandarMail;
+    private static final String TAG = "MainActivity";
+
+    @Override
+    protected void onCreate(Bundle savedInstanceState) {
+        super.onCreate(savedInstanceState);
+        setContentView(R.layout.activity_main);
+
+        this.botonRegistrarLog = (Button) this.findViewById(R.id.botonRegistrarLog);
+        this.botonRegistrarLog.setOnClickListener(new View.OnClickListener() {
+            @Override
+            public void onClick(View v) {
+                Toast toast1 =
+                        Toast.makeText(getApplicationContext(),
+                           "===> REGISTRAMOS LOG", Toast.LENGTH_SHORT);
+                Log.d(TAG ,"==> REGISTRAMOS EN EL LOG click botón ==");
+                toast1.show();
+            }
+        });
+
+        this.botonMandarMail = (Button) this.findViewById(R.id.botonMandarMail);
+        this.botonMandarMail.setOnClickListener(new View.OnClickListener() {
+            @Override
+            public void onClick(View v) {
+                Log.d(TAG ,"==> REGISTRAMOS EN EL LOG click botón ==");
+                String mailTo = "mailto:diegoalejandro.mernies@bbva.com";
+                Intent intent = new Intent(Intent.ACTION_SENDTO, Uri.parse(mailTo));
+                startActivity(intent);
+            }
+        });
+
+        this.botonNuevoActivity = (Button) this.findViewById(R.id.botonNuevoActivity);
+
+
+        Log.d(TAG, "** Estamos en onCreate()");
+    }
+
+    @Override
+    protected void onStart() {
+        super.onStart();
+        Log.d(TAG, " * * * *Estamos en onStart()");
+    }
+
+    @Override
+    protected void onResume() {
+        super.onResume();
+        Log.d(TAG, " * * * *Estamos en onResume()");
+    }
+
+    @Override
+    protected void onDestroy() {
+        super.onDestroy();
+        Log.d(TAG, " * * * *Estamos en onDestroy()");
+    }
+
+    @Override
+    protected void onStop() {
+        super.onStop();
+        Log.d(TAG, " * * * *Estamos en onStop()");
+    }
+
+    @Override
+    protected void onPause() {
+        super.onPause();
+        Log.d(TAG, " * * * *Estamos en onPause()");
+    }
+}
+```
 
 ***
-## Ejercicio 7: Disparar otro Activity
+## Ejercicio 8: Disparar otro Activity
 1. Crear nuevo Activity "NuevoActivity"
 2. Abrir MainActivity.java
 3. Buscar método onCreate y agregar Intent en método onClick
