@@ -483,7 +483,7 @@ Quedaría:
 ```
 
 ***
-## Ejercicio 8: Clonar NinjaCryptocurrencies
+## Ejercicio 9: Clonar NinjaCryptocurrencies
 1. Abrir una consola. Alt + Barra espaciadora y teclear: konsole
 2. mkdir srcTallerNinja
 3. cd srcTallerNinja
