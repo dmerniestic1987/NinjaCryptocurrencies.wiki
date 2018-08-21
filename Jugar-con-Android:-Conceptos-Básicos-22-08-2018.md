@@ -50,7 +50,8 @@ Ejecutar con USB
     xmlns:tools="http://schemas.android.com/tools"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    tools:context=".Ejercicio3">
+    tools:context=".MainActivity">
+
 
     <TextView
         android:id="@+id/textView3"
@@ -78,9 +79,7 @@ Ejecutar con USB
         android:id="@+id/botonNuevoActivity"
         android:layout_width="138dp"
         android:layout_height="wrap_content"
-        android:layout_alignParentTop="true"
-        android:layout_centerHorizontal="true"
-        android:layout_marginTop="193dp"
+        android:layout_centerInParent="true"
         android:background="@android:color/holo_orange_dark"
         android:text="Nuevo Activity" />
 
@@ -90,7 +89,7 @@ Ejecutar con USB
         android:layout_height="wrap_content"
         android:layout_alignParentBottom="true"
         android:layout_centerHorizontal="true"
-        android:layout_marginBottom="171dp"
+        android:layout_marginBottom="121dp"
         android:background="@android:color/holo_green_dark"
         android:text="Enviar e-Mail" />
 
@@ -110,6 +109,7 @@ Ejecutar con USB
 1. Abrimos la clase MainActivity.java.
 2. Agregamos Creamos las variables del tipo Button. 
 3. en método onCreate Agregamos un Log
+
 ```java
 import android.support.v7.app.AppCompatActivity;
 import android.os.Bundle;
@@ -136,9 +136,55 @@ public class MainActivity extends AppCompatActivity {
     }
 }
 ```
+***
+## Ejercicio 5: Click en Registrar Log -> Toast + Log.
+1. Abrir MainActivity.java
+2. en onCreate agregamos el Listener del tipo "OnClikListener" que detecta clicks.
+3. Mostrar un mensaje en pantalla y registrar un mensaje en el consola.
+
+```java
+import android.support.v7.app.AppCompatActivity;
+import android.os.Bundle;
+import android.util.Log;
+import android.view.View;
+import android.widget.Button;
+import android.widget.Toast;
+
+public class MainActivity extends AppCompatActivity {
+    //Agregamos las referenicas de los botones a nuestra clase
+    private Button botonRegistrarLog;
+    private Button botonNuevoActivity;
+    private Button botonMandarMail;
+    private static final String TAG = "MainActivity";
+
+    @Override
+    protected void onCreate(Bundle savedInstanceState) {
+        super.onCreate(savedInstanceState);
+        setContentView(R.layout.activity_main);
+
+        this.botonRegistrarLog = (Button) this.findViewById(R.id.botonRegistrarLog);
+        this.botonRegistrarLog.setOnClickListener(new View.OnClickListener() {
+            @Override
+            public void onClick(View v) {
+                Toast toast1 =
+                        Toast.makeText(getApplicationContext(),
+                           "===> REGISTRAMOS LOG", Toast.LENGTH_SHORT);
+                Log.d(TAG ,"==> REGISTRAMOS EN EL LOG click botón ==");
+                toast1.show();
+            }
+        });
+
+        this.botonMandarMail = (Button) this.findViewById(R.id.botonMandarMail);
+        this.botonNuevoActivity = (Button) this.findViewById(R.id.botonNuevoActivity);
+
+
+        Log.d(TAG, "** Estamos en onCreate()");
+    }
+}
+```
 
 ***
-## Ejercicio 5: Ciclo de vida de App.
+## Ejercicio 6: Ciclo de vida de App.
 1. Abrir MainActivity.java
 2. Agregar los siguientes  métodos.
 3. Ejecutar
@@ -175,7 +221,7 @@ public class MainActivity extends AppCompatActivity {
 ```
 
 ***
-## Ejercicio 6: Disparar otro Activity
+## Ejercicio 7: Disparar otro Activity
 1. Crear nuevo Activity "NuevoActivity"
 2. Abrir MainActivity.java
 3. Buscar método onCreate y agregar Intent en método onClick
@@ -277,7 +323,7 @@ public class MainActivity extends AppCompatActivity {
 ```
 
 ***
-## Ejercicio 7: Agregar Imágenes
+## Ejercicio 8: Agregar Imágenes
 1. Descargar archivos de ejemplo: [https://drive.google.com/drive/folders/1uhvUNTxoXv7M57SK4nyhRCFAD2FvcQ6Q?usp=sharing](https://drive.google.com/drive/folders/1uhvUNTxoXv7M57SK4nyhRCFAD2FvcQ6Q?usp=sharing)
 2. Agregar imagenes al proyecto AndroidStudio -> Carpeta app -> res -> drawable
 3. Abrir el archivo content_nuevo.xml
