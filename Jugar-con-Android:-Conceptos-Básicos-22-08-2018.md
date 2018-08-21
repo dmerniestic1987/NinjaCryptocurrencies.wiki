@@ -106,49 +106,33 @@ Ejecutar con USB
 ```
 
 ***
-## Ejercicio 4: Agregar mensajes de LOG
-1. Abrimos la clase MainActivity.java
-2. Agregamos Log.d("TAGTALLER", "Cualquier dato");
+## Ejercicio 4: Agregamos los botones al código Java
+1. Abrimos la clase MainActivity.java.
+2. Agregamos Creamos las variables del tipo Button. 
+3. en método onCreate Agregamos un Log
 ```java
+import android.support.v7.app.AppCompatActivity;
+import android.os.Bundle;
+import android.util.Log;
+import android.widget.Button;
+
 public class MainActivity extends AppCompatActivity {
+    //Agregamos las referenicas de los botones a nuestra clase
+    private Button botonRegistrarLog;
+    private Button botonNuevoActivity;
+    private Button botonMandarMail;
+    private static final String TAG = "MainActivity"
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
         setContentView(R.layout.activity_main);
-        Toolbar toolbar = (Toolbar) findViewById(R.id.toolbar);
-        setSupportActionBar(toolbar);
 
-        FloatingActionButton fab = (FloatingActionButton) findViewById(R.id.fab);
-        fab.setOnClickListener(new View.OnClickListener() {
-            @Override
-            public void onClick(View view) {
-                Snackbar.make(view, "Sarlanga Marlanga", Snackbar.LENGTH_LONG)
-                        .setAction("Action", null).show();
+        this.botonRegistrarLog = (Button) this.findViewById(R.id.botonRegistrarLog);
+        this.botonNuevoActivity = (Button) this.findViewById(R.id.botonNuevoActivity);
+        this.botonMandarMail = (Button) this.findViewById(R.id.botonMandarMail);
 
-                Log.d("TAGTALLER", " CLICK EN SARLANGA MARLANGA");
-            }
-        });
-
-        Log.d("TAGTALLER", " * * * *Estamos en onCreate()");
-    }
-
-    @Override
-    public boolean onCreateOptionsMenu(Menu menu) {
-        getMenuInflater().inflate(R.menu.menu_main, menu);
-
-        Log.d("TAGTALLER", "onCreateMenuOption ** ");
-        return true;
-    }
-
-    @Override
-    public boolean onOptionsItemSelected(MenuItem item) {
-        int id = item.getItemId();
-        if (id == R.id.action_settings) {
-            Log.d("TAGTALLER", "CLICK EN SETTINGS ");
-            return true;
-        }
-        return super.onOptionsItemSelected(item);
+        Log.d(TAG, "** Estamos en onCreate()");
     }
 }
 ```
