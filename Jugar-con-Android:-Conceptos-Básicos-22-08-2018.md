@@ -189,35 +189,76 @@ public class MainActivity extends AppCompatActivity {
 2. Agregar los siguientes  métodos.
 3. Ejecutar
 ```java
+package com.example.dmernies.myapplication;
+
+import android.support.v7.app.AppCompatActivity;
+import android.os.Bundle;
+import android.util.Log;
+import android.view.View;
+import android.widget.Button;
+import android.widget.Toast;
+
+public class MainActivity extends AppCompatActivity {
+    //Agregamos las referenicas de los botones a nuestra clase
+    private Button botonRegistrarLog;
+    private Button botonNuevoActivity;
+    private Button botonMandarMail;
+    private static final String TAG = "MainActivity";
+
+    @Override
+    protected void onCreate(Bundle savedInstanceState) {
+        super.onCreate(savedInstanceState);
+        setContentView(R.layout.activity_main);
+
+        this.botonRegistrarLog = (Button) this.findViewById(R.id.botonRegistrarLog);
+        this.botonRegistrarLog.setOnClickListener(new View.OnClickListener() {
+            @Override
+            public void onClick(View v) {
+                Toast toast1 =
+                        Toast.makeText(getApplicationContext(),
+                           "===> REGISTRAMOS LOG", Toast.LENGTH_SHORT);
+                Log.d(TAG ,"==> REGISTRAMOS EN EL LOG click botón ==");
+                toast1.show();
+            }
+        });
+
+        this.botonMandarMail = (Button) this.findViewById(R.id.botonMandarMail);
+        this.botonNuevoActivity = (Button) this.findViewById(R.id.botonNuevoActivity);
+
+
+        Log.d(TAG, "** Estamos en onCreate()");
+    }
+
     @Override
     protected void onStart() {
         super.onStart();
-        Log.d("TAGTALLER", " * * * *Estamos en onStart()");
+        Log.d(TAG, " * * * *Estamos en onStart()");
     }
 
     @Override
     protected void onResume() {
         super.onResume();
-        Log.d("TAGTALLER", " * * * *Estamos en onResume()");
+        Log.d(TAG, " * * * *Estamos en onResume()");
     }
 
     @Override
     protected void onDestroy() {
         super.onDestroy();
-        Log.d("TAGTALLER", " * * * *Estamos en onDestroy()");
+        Log.d(TAG, " * * * *Estamos en onDestroy()");
     }
 
     @Override
     protected void onStop() {
         super.onStop();
-        Log.d("TAGTALLER", " * * * *Estamos en onStop()");
+        Log.d(TAG, " * * * *Estamos en onStop()");
     }
 
     @Override
     protected void onPause() {
         super.onPause();
-        Log.d("TAGTALLER", " * * * *Estamos en onPause()");
+        Log.d(TAG, " * * * *Estamos en onPause()");
     }
+}
 ```
 
 ***
